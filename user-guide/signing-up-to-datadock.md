@@ -6,6 +6,6 @@ If you do not already have a GitHub account you will be prompted to create one a
 The first time you sign in to DataDock with your GitHub account you'll need to grant the DataDock application access to your account. We use this access to create and update data in your target repositories. 
 
 After the granting access to the application, you will finally be asked to confirm that you agree to our 
-[Terms of Service](http://manage.datadock.io/terms), which completes the Sign Up process.
+[Terms of Service](https://datadock.io/info/terms), which completes the Sign Up process.
 
-[&lArr; Back to User Guide](/DataDock/datadock/wiki/user-guide)
+[&lArr; Back to Docs Home](/DataDock/datadock/wiki/)
