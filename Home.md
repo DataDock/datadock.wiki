@@ -1,7 +1,7 @@
 
 ## Getting Started
 
- - 15 Minutes to get started with DataDock
+[15 Minutes to get started with DataDock](/DataDock/datadock/wiki/getting-started)
 		
 ## User Guide
 

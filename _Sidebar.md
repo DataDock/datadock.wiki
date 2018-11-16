@@ -1,1 +1,20 @@
-TODO
+
+#### Getting Started
+
+ - [15 Minutes to get started with DataDock](/DataDock/datadock/wiki/getting-started)
+		
+#### User Guide
+ 
+ - [Signing Up To DataDock](/DataDock/datadock/wiki/signing-up-to-datadock)
+ - [Logging In and Out](/DataDock/datadock/wiki/logging-in-and-out)
+ - [Dashboard](/DataDock/datadock/wiki/dashboard)
+ - [Adding Data](/DataDock/datadock/wiki/adding-data)
+ - [Choosing A License For Your Data](/DataDock/datadock/wiki/choosing-a-license)
+ - [Datatypes](/DataDock/datadock/wiki/datatypes)
+ - [Selecting An Identifier](/DataDock/datadock/wiki/selecting-an-identifier)
+ - [Property URLs](/DataDock/datadock/wiki/property-urls)
+ - [Updating Data](/DataDock/datadock/wiki/updating-data)
+ - [Deleting Data](/DataDock/datadock/wiki/deleting-data)
+ - [Deleting Your Account](/DataDock/datadock/wiki/deleting-your-account)
+ - [Getting Help](/DataDock/datadock/wiki/getting-help)
+
