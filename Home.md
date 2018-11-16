@@ -8,7 +8,7 @@
 
 The following documents provide more detailed information about working with DataDock
  
- - [Signing Up To DataDock](/signing-up-to-datadock)
+ - [Signing Up To DataDock](/DataDock/datadock/wiki/signing-up-to-datadock)
  - Logging In and Out
  - Dashboard
  - Adding Data
