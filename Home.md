@@ -1,4 +1,3 @@
-#DataDock Documentation
 
 ## Getting Started
 
