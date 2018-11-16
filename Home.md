@@ -1,4 +1,6 @@
 
+[[/DataDock/datadock/wiki/images/datadock.png|DataDock]]
+
 ## Getting Started
 
 [15 Minutes to get started with DataDock](/DataDock/datadock/wiki/getting-started)
