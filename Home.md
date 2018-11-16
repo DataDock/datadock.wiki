@@ -2,13 +2,13 @@
 
 ## Getting Started
 
- - [15 Minutes to get started with DataDock](#)
+ - 15 Minutes to get started with DataDock
 		
 ## User Guide
 
 The following documents provide more detailed information about working with DataDock
  
- - [Signing Up To DataDock](user-guide/signing-up-to-datadock)
+ - [Signing Up To DataDock](/signing-up-to-datadock)
  - Logging In and Out
  - Dashboard
  - Adding Data
