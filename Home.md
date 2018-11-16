@@ -1,5 +1,5 @@
 
-[[/DataDock/datadock/wiki/images/datadock.png|DataDock]]
+[[datadock.png|DataDock]]
 
 ## Getting Started
 
