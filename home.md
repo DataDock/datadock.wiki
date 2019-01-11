@@ -25,7 +25,7 @@ The following documents provide more detailed information about working with Dat
  - [Getting Help](/DataDock/datadock/wiki/getting-help)
 
 
-## User Guide - Your data portal
+## User Guide - Your HTML Data Portal
 
  - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
  - [GitHub Page settings](/DataDock/datadock/wiki/GitHub-Pages-settings)
