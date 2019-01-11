@@ -13,6 +13,7 @@ The following documents provide more detailed information about working with Dat
  - [Logging In and Out](/DataDock/datadock/wiki/logging-in-and-out)
  - [Dashboard](/DataDock/datadock/wiki/dashboard)
  - [Adding Data](/DataDock/datadock/wiki/adding-data)
+ - [File size limits](/DataDock/datadock/wiki/size-limits)
  - [Choosing A License For Your Data](/DataDock/datadock/wiki/choosing-a-license)
  - [Datatypes](/DataDock/datadock/wiki/datatypes)
  - [Selecting An Identifier](/DataDock/datadock/wiki/selecting-an-identifier)
