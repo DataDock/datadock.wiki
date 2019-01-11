@@ -44,7 +44,7 @@ We recommend using CC-0 whenever possible as this provides the most freedom and 
 you should ensure that you comply with the licensing terms of any source data you have used to create your data as well as with the policies of your
 organisation.
 
-**NOTE** - we are aware that there are many other licenses available, we have tried to keep the choice as simple as possible. However we [welcome feedback](https://github.com/DataDock/datadock/issues)
+**NOTE** - we are aware that there are many other licenses available, we have tried to keep the choice as simple as possible. However we [welcome feedback](/DataDock/datadock/wiki/getting-help)
 on other licenses that we should consider adding support for.
 
 ### Add Tags
@@ -79,11 +79,19 @@ If you do choose to select a column, you should ensure that this column meets th
   1. The values on each row should be unique.
   1. The values should be a natural identifier for the thing described by the other columns in the row.
   
-For more information, read the [Selecting an identifier](/DataDock/datadock/wiki/choosing-a-license) documentation.
+For more information, read the [Selecting an identifier](/DataDock/datadock/wiki/selecting-an-identifier) documentation.
+
+### Add / Overwrite Existing Data
+
+If your dataset identifier is an exact match to a dataset that already exists in your repository then the default action of DataDock is to overwrite the existing data with your uploaded data. If you want to _add_ new data to the existing data, select this option.
   
 ### Choose visibility 
 
 Before you upload your data, select whether you want your dataset to appear on the DataDock homepage and search results. By default, each dataset is visible on the homepage and search.
+
+### Save as template
+
+Often dataset uploads are similar in column layout and metadata, if you think that you will be uploading spreadsheets with matching column layouts and want to reuse the same metadata/column setup, then select this option. A template will be added to your template library which can be used to upload similar datasets in the future.
 	
 ### Upload the CSV
 
@@ -99,7 +107,7 @@ error messages mean you should [get in touch with us](/DataDock/datadock/wiki/ge
 
 ### Explore Your Data
 
-If the conversion process completes successfully, at the end of the process your data is published and ready to be explorerd. You can do this by returning
+If the conversion process completes successfully, at the end of the process your data is published and ready to be explored. You can do this by returning
 to your Dashboard page where you should see the new dataset shown at the top of the dataset list. Click on the `Explore` button to go to the dataset metadata
 page from where you can start to explore some of the data in the dataset.
 
