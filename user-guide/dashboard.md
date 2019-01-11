@@ -28,7 +28,7 @@ Displays all datasets published to your user/organization.
 
 If you have already selected a repository, the Add Data button will take you directly to the upload form. If you have not selected a repository, you will be shown a selection list of all repositories for your user/organization.
 
-For more information, read the [Adding Data](/DataDock/datadock/wiki/adding-data.html) documentation.
+For more information, read the [Adding Data](https://github.com/DataDock/datadock/wiki/adding-data) documentation.
 
 ## Job History
 
