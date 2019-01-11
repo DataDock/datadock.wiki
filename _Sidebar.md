@@ -3,7 +3,7 @@
 
  - [15 Minutes to get started with DataDock](/DataDock/datadock/wiki/getting-started)
 		
-#### User Guide
+#### User Guide - dataset management
  
  - [Signing Up To DataDock](/DataDock/datadock/wiki/signing-up-to-datadock)
  - [Logging In and Out](/DataDock/datadock/wiki/logging-in-and-out)
@@ -20,3 +20,7 @@
  - [Deleting Your Account](/DataDock/datadock/wiki/deleting-your-account)
  - [Getting Help](/DataDock/datadock/wiki/getting-help)
 
+#### User Guide - Your data portal
+
+ - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
+ - [GitHub Page settings](/DataDock/datadock/wiki/GitHub-Pages-settings)
