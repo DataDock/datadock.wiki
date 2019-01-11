@@ -5,7 +5,7 @@
 
 [15 Minutes to get started with DataDock](/DataDock/datadock/wiki/getting-started)
 		
-## User Guide
+## User Guide - Dataset Management
 
 The following documents provide more detailed information about working with DataDock
  
@@ -24,3 +24,8 @@ The following documents provide more detailed information about working with Dat
  - [Deleting Your Account](/DataDock/datadock/wiki/deleting-your-account)
  - [Getting Help](/DataDock/datadock/wiki/getting-help)
 
+
+## User Guide - Your data portal
+
+ - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
+ - [GitHub Page settings](/DataDock/datadock/wiki/GitHub-Pages-settings)
