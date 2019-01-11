@@ -13,6 +13,7 @@
  - [Datatypes](/DataDock/datadock/wiki/datatypes)
  - [Selecting An Identifier](/DataDock/datadock/wiki/selecting-an-identifier)
  - [Property URLs](/DataDock/datadock/wiki/property-urls)
+ - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
  - [Updating Data](/DataDock/datadock/wiki/updating-data)
  - [Deleting Data](/DataDock/datadock/wiki/deleting-data)
  - [Deleting Your Account](/DataDock/datadock/wiki/deleting-your-account)
