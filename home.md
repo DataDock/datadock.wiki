@@ -20,6 +20,7 @@ The following documents provide more detailed information about working with Dat
  - [Property URLs](/DataDock/datadock/wiki/property-urls)
  - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
  - [Updating Data](/DataDock/datadock/wiki/updating-data)
+ - [Creating and Using Templates](/DataDock/datadock/wiki/Creating-and-using-templates)
  - [Deleting Data](/DataDock/datadock/wiki/deleting-data)
  - [Deleting Your Account](/DataDock/datadock/wiki/deleting-your-account)
  - [Getting Help](/DataDock/datadock/wiki/getting-help)
