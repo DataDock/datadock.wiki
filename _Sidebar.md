@@ -15,6 +15,7 @@
  - [Selecting An Identifier](/DataDock/datadock/wiki/selecting-an-identifier)
  - [Property URLs](/DataDock/datadock/wiki/property-urls)
  - [Creating Child Resources](creating-child-resources)
+ - [URI Templates](URI-Templates)
  - [Setting Up Search Buttons](/DataDock/datadock/wiki/settings-pages-and-portal-search-buttons)
  - [Updating Data](/DataDock/datadock/wiki/updating-data)
  - [Creating and Using Templates](/DataDock/datadock/wiki/Creating-and-using-templates)
