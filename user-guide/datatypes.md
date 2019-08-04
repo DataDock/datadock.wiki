@@ -65,7 +65,7 @@ In the output RDF data these columns will result in XML Schema boolean anyURI va
 
 ### URI Template
 
-Use for columns that contain URIs that you want to use as the identifier of another linked data resource. This datatype can be configured to use a [URI Template]
+Use for columns that contain URIs that you want to use as the identifier of another linked data resource. This datatype can be configured to use a [URI Template](Uri Templates).
 
 In the output RDF data columns of this type will result in new RDF resources being added to the generated graph.
 
