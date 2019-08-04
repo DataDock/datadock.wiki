@@ -57,11 +57,11 @@ In the output RDF data these columns will result in XML Schema boolean datatype 
 
 ### URI
 
-Use for columns that contain URIs or URLs such as links to web pages.
+Use for columns that contain URIs or URLs such as links to web pages or to other linked data resources.
 
-Content will be validated for conformance to the URI specification.
+The column content will be validated for conformance to the URI specification.
 
-In the output RDF data these columns will result in XML Schema boolean anyURI values.
+In the output RDF data these columns will result in new RDF resources being added to the generated graph.
 
 ### URI Template
 
