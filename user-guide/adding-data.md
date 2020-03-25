@@ -49,7 +49,7 @@ on other licenses that we should consider adding support for.
 
 ### Add Tags
 
-You may choose to add any number of keyword tags to your dataset in the `Tags` field. As you type in this field, pressing either comma (,) or Enter on your keyboard will create a separate keyword.
+You may choose to add any number of keyword tags to your dataset in the `Tags` field. As you type in this field, pressing Enter on your keyboard will create a separate keyword.
 
 We recommend at least tagging the content with the subject of the data. You may want to also consider tagging it with the geographical region(s) to which the data applies.
 
@@ -66,6 +66,7 @@ From this it will set an initial datatype for each column - this is the definiti
   - **Date** - for date values without any time component
   - **Date And Time** - for date values that include a time component
   - **True / False** - for boolean values such as "true" and "false", "T" and "F", "1" and "0"
+  - **URI Template** - for creating linked data resources using the value from one or more columns of the data. This is an advanced datatype for special use-cases.
 	
 For more details about the different datatypes and how they are processed during the conversion, please see the [Datatypes](/DataDock/datadock/wiki/datatypes) article.
 
