@@ -56,14 +56,15 @@ you are not already logged in) and then grant the DataDock application access to
 
 ## Your dashboard
 
-You can access your dashboard at anytime either by navigating to [/dashboard](https://datadock.io/dashboard) directly or using the menu in at the top of the page.
+You can access your dashboard at anytime using the menu in at the top of the page.
 
 The dashboard menu shows a summary for your GitHub account, the GitHub organisations that you have access to, and an "Everything" level that shows all DataDock data published to both your own GitHub and your organisations.
  
 ## Import Your Data
 
-Go to [Add Data](https://datadock.io/dashboard/import) to load your data. 
-You will be required to select the file containing the CSV data you wish to import. That data will first be loaded  so that you can review it and configure how it will be processed before publishing.
+Use the `Add Data` link which can be found on your dashboard menu bar or in the drop-down menu at the top of the page to go to the import interface. If you use the menu at the top of the page or your dashboard view is at the organistaion/user level you will be prompted to select which repository you wish to add your data to. If you use the menu item in the dashboard view for a specific repository, then this step will be skipped and your import will be into the repository you are currently viewing in the dashboard.
+
+You will be required to select the file containing the CSV data you wish to import. That data will first be loaded locally so that you can review it and configure how it will be processed before publishing. This review and configuration step takes place entirely within your browser - no data is sent to Datadock until you reach the final upload step of the process.
 
 ### Dataset Details
 
